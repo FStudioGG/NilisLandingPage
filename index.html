@@ -3,13 +3,14 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
     <title>Nili Salgados | Amor em forma de salgados</title>
     <meta name="description"
         content="Bateu a fome? Peça Nili Salgados e Doces pelo iFood ou 99Food. Amor em forma de salgados com delivery rápido em Nova Campinas, Duque de Caxias - RJ.">
     <meta name="robots" content="index, follow">
     <meta name="author" content="Nili Salgados e Doces">
+    <meta name="theme-color" content="#d52e34">
 
     <meta property="og:type" content="website">
     <meta property="og:locale" content="pt_BR">
@@ -19,15 +20,20 @@
         content="Bateu a fome? Escolha seu app favorito e peça nosso delivery de salgados e doces em Duque de Caxias.">
     <meta property="og:image" content="https://www.nilisalgados.shop/img/NiliLogoVerm2.JPEG">
 
-    <link rel="icon" href="./img/NiliLogoVerm2.JPEG">
+    <link rel="icon" type="image/png" sizes="32x32" href="./img/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./img/favicon-16x16.png">
+    <link rel="shortcut icon" href="./img/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="./img/apple-touch-icon.png">
+    <link rel="manifest" href="./site.webmanifest">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://cdnjs.cloudflare.com">
 
-    <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Grandstander:wght@700;800&family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
 
     <script type="application/ld+json">
     {
@@ -36,7 +42,7 @@
       "name": "Nili Salgados e Doces",
       "image": "https://www.nilisalgados.shop/img/NiliLogoVerm2.JPEG",
       "telephone": "+5521966045940",
-      "url": "https://www.nilisalgados.shop", 
+      "url": "https://www.nilisalgados.shop",
       "slogan": "Amor em forma de salgados.",
       "address": {
         "@type": "PostalAddress",
@@ -50,157 +56,89 @@
       ]
     }
     </script>
-
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        'nili-red': '#d52e34',
-                        'nili-yellow': '#F5B041',
-                    },
-                    fontFamily: {
-                        sans: ['Poppins', 'sans-serif'],
-                    },
-                    animation: {
-                        'bounce-slow': 'bounce 3s infinite',
-                        'pulse-fast': 'pulse 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite',
-                    }
-                }
-            }
-        }
-    </script>
-
-    <style>
-        body {
-            background-color: #d52e34;
-        }
-
-        .float-animation {
-            animation: float 4s ease-in-out infinite;
-        }
-
-        @keyframes float {
-            0% {
-                transform: translateY(0px);
-            }
-
-            50% {
-                transform: translateY(-15px);
-            }
-
-            100% {
-                transform: translateY(0px);
-            }
-        }
-
-        .button-hover-effect {
-            transition: all 0.3s ease;
-        }
-
-        .button-hover-effect:hover {
-            transform: translateY(-5px) scale(1.05);
-            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
-        }
-    </style>
 </head>
 
-<body class="bg-nili-red text-white min-h-screen flex flex-col justify-between overflow-x-hidden font-sans">
+<body>
 
-    <main class="flex-grow flex flex-col items-center justify-center px-4 py-12 w-full max-w-4xl mx-auto">
+    <main class="page">
+        <div class="ticket">
 
-        <div class="mb-8 relative z-10 w-48 md:w-56 float-animation">
-            <img src="./img/NiliLogoVerm2.JPEG"
-                alt="Logo da Nili Salgados e Doces - Mascote em formato de coxinha apontando para o nome"
-                class="w-full h-auto drop-shadow-2xl rounded-3xl">
-        </div>
+            <div class="logo-wrap">
+                <img src="./img/NiliLogoVerm2.JPEG"
+                    alt="Logo da Nili Salgados e Doces - Mascote em formato de coxinha apontando para o nome"
+                    class="logo-img">
+            </div>
 
-        <div class="text-center mb-10 z-10">
-            <h1 class="text-4xl md:text-5xl font-extrabold mb-2 drop-shadow-md">
-                Bateu a fome?
-            </h1>
-            <h2 class="text-xl md:text-2xl font-bold mb-4 text-white drop-shadow-md">
-                Amor em forma de salgados.
-            </h2>
-            <p class="text-md opacity-90">
-                Escolha o seu app favorito e aproveite:
+            <h1 class="headline">Bateu a fome?</h1>
+            <p class="subline">Amor em forma de salgados.</p>
+            <p class="helper">Escolha o seu app favorito e aproveite:</p>
+
+            <div class="primary-actions">
+                <a href="https://www.ifood.com.br/delivery/duque-de-caxias-rj/nili-salgados-e-doces-nova-campinas/26ee72a1-0d17-4b32-8917-53ac7ea9aeb6"
+                    target="_blank" rel="noopener noreferrer" class="btn btn-ifood">
+                    <span class="btn-row">
+                        <i class="fa-solid fa-motorcycle"></i>
+                        <span class="btn-label">Pedir no iFood</span>
+                    </span>
+                    <span class="rating">
+                        5.0
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </span>
+                </a>
+
+                <a href="https://oia.99app.com/dlp9/0pX5Qi" target="_blank" rel="noopener noreferrer"
+                    class="btn btn-99food">
+                    <span class="btn-row">
+                        <i class="fa-solid fa-utensils"></i>
+                        <span class="btn-label">Pedir no 99Food</span>
+                    </span>
+                    <span class="rating">
+                        4.9
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke"></i>
+                    </span>
+                </a>
+            </div>
+
+            <p class="custom-note">
+                <i class="fa-solid fa-cake-candles"></i>
+                <span><strong>Encomendas personalizadas?</strong> Chama a gente no WhatsApp.</span>
             </p>
+
+            <div class="secondary-actions">
+                <a href="https://wa.me/5521966045940" target="_blank" rel="noopener noreferrer" class="pill">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <span class="pill-text">
+                        <span class="pill-main">(21) 96604-5940</span>
+                        <span class="pill-sub">Dúvidas e encomendas</span>
+                    </span>
+                </a>
+
+                <a href="https://www.instagram.com/nilisalgadosedoces" target="_blank" rel="noopener noreferrer"
+                    class="pill">
+                    <i class="fa-brands fa-instagram"></i>
+                    <span class="pill-text">
+                        <span class="pill-main">@nilisalgadosedoces</span>
+                        <span class="pill-sub">Novidades e promoções</span>
+                    </span>
+                </a>
+            </div>
+
         </div>
-
-        <div class="flex flex-col md:flex-row gap-4 w-full max-w-2xl px-4 z-10 mb-6">
-            <a href="https://www.ifood.com.br/delivery/duque-de-caxias-rj/nili-salgados-e-doces-nova-campinas/26ee72a1-0d17-4b32-8917-53ac7ea9aeb6"
-                target="_blank" rel="noopener noreferrer"
-                class="button-hover-effect flex flex-col items-center justify-center bg-white text-red-600 font-bold py-4 px-4 sm:px-8 rounded-3xl shadow-2xl flex-1 relative overflow-hidden group">
-                <span
-                    class="absolute w-0 h-0 transition-all duration-500 ease-out bg-red-100 rounded-full group-hover:w-full group-hover:h-72 opacity-20"></span>
-                <div class="flex items-center gap-2 sm:gap-3 mb-1">
-                    <i class="fa-solid fa-motorcycle text-xl sm:text-2xl relative z-10"></i>
-                    <span class="text-lg sm:text-xl whitespace-nowrap relative z-10">Pedir no iFood</span>
-                </div>
-                <div class="flex items-center gap-1 text-sm text-yellow-500 relative z-10">
-                    <span class="text-gray-600 mr-1 font-semibold">5.0</span>
-                    <i class="fa-solid fa-star text-xs"></i>
-                    <i class="fa-solid fa-star text-xs"></i>
-                    <i class="fa-solid fa-star text-xs"></i>
-                    <i class="fa-solid fa-star text-xs"></i>
-                    <i class="fa-solid fa-star text-xs"></i>
-                </div>
-            </a>
-
-            <a href="https://oia.99app.com/dlp9/0pX5Qi" target="_blank" rel="noopener noreferrer"
-                class="button-hover-effect flex flex-col items-center justify-center bg-nili-yellow text-gray-900 font-bold py-4 px-4 sm:px-8 rounded-3xl shadow-2xl flex-1 relative overflow-hidden group">
-                <span
-                    class="absolute w-0 h-0 transition-all duration-500 ease-out bg-white rounded-full group-hover:w-full group-hover:h-72 opacity-30"></span>
-                <div class="flex items-center gap-2 sm:gap-3 mb-1">
-                    <i class="fa-solid fa-utensils text-xl sm:text-2xl relative z-10"></i>
-                    <span class="text-lg sm:text-xl whitespace-nowrap relative z-10">Pedir no 99Food</span>
-                </div>
-                <div class="flex items-center gap-1 text-sm text-gray-800 relative z-10">
-                    <span class="text-gray-900 mr-1 font-semibold">4.9</span>
-                    <i class="fa-solid fa-star text-xs"></i>
-                    <i class="fa-solid fa-star text-xs"></i>
-                    <i class="fa-solid fa-star text-xs"></i>
-                    <i class="fa-solid fa-star text-xs"></i>
-                    <i class="fa-solid fa-star-half-stroke text-xs"></i>
-                </div>
-            </a>
-        </div>
-
-        <div class="flex flex-col sm:flex-row justify-center gap-4 w-full max-w-2xl px-4 z-10 mb-8">
-            <a href="https://wa.me/5521966045940" target="_blank" rel="noopener noreferrer"
-                class="button-hover-effect flex flex-col items-center justify-center bg-black/15 hover:bg-black/25 text-white py-3 px-5 rounded-2xl transition-colors border border-white/20 flex-1">
-                <div class="flex items-center gap-2 mb-0.5">
-                    <i class="fa-brands fa-whatsapp text-xl"></i>
-                    <span class="font-medium text-base md:text-lg leading-none">(21) 96604-5940</span>
-                </div>
-                <span class="text-[10.5px] sm:text-xs opacity-75 font-light text-center w-full block">Para tirar dúvidas
-                    e encomendas</span>
-            </a>
-
-            <a href="https://www.instagram.com/nilisalgadosedoces" target="_blank" rel="noopener noreferrer"
-                class="button-hover-effect flex flex-col items-center justify-center bg-black/15 hover:bg-black/25 text-white py-3 px-5 rounded-2xl transition-colors border border-white/20 flex-1">
-                <div class="flex items-center gap-2 mb-0.5">
-                    <i class="fa-brands fa-instagram text-xl"></i>
-                    <span class="font-medium text-base md:text-lg leading-none">@nilisalgadosedoces</span>
-                </div>
-                <span class="text-[10.5px] sm:text-xs opacity-75 font-light text-center w-full block">Novidades e
-                    Promoções</span>
-            </a>
-        </div>
-
     </main>
 
-    <footer class="bg-black/20 backdrop-blur-sm text-white/80 py-6 text-center text-sm w-full">
-        <div class="container mx-auto px-4">
-            <p class="opacity-75 text-xs">
-                &copy; <span id="currentYear"></span> Nili Salgados é uma marca FStudio. Todos os direitos reservados.
-            </p>
-        </div>
+    <footer>
+        <p>&copy; <span id="currentYear"></span> Nili Salgados é uma marca FStudio. Todos os direitos reservados.</p>
     </footer>
 
-    <script>
-        document.getElementById('currentYear').textContent = new Date().getFullYear();
-    </script>
+    <script src="./script.js" defer></script>
 
 </body>
 
