@@ -10,7 +10,7 @@
         content="Bateu a fome? Peça Nili Salgados e Doces pelo iFood ou 99Food. Amor em forma de salgados com delivery rápido em Nova Campinas, Duque de Caxias - RJ.">
     <meta name="robots" content="index, follow">
     <meta name="author" content="Nili Salgados e Doces">
-    <meta name="theme-color" content="#d52e34">
+    <meta name="theme-color" content="#7a1620">
 
     <meta property="og:type" content="website">
     <meta property="og:locale" content="pt_BR">
@@ -31,7 +31,7 @@
     <link rel="preconnect" href="https://cdnjs.cloudflare.com">
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@700&family=Poppins:wght@400;500;600;700&display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="./styles.css">
 
@@ -60,77 +60,82 @@
 
 <body>
 
+    <div class="grain" aria-hidden="true"></div>
+
     <main class="page">
-        <div class="ticket">
+        <div class="ticket-wrap">
+            <div class="ticket" id="ticket">
 
-            <div class="logo-wrap">
-                <img src="./img/NiliLogoVerm2.JPEG"
-                    alt="Logo da Nili Salgados e Doces - Mascote em formato de coxinha apontando para o nome"
-                    class="logo-img">
+                <div class="logo-wrap reveal" style="--d:0">
+                    <img src="./img/NiliLogoVerm2.JPEG"
+                        alt="Logo da Nili Salgados e Doces - Mascote em formato de coxinha apontando para o nome"
+                        class="logo-img">
+                </div>
+
+                <h1 class="headline reveal" style="--d:1">Bateu a fome?</h1>
+                <p class="subline reveal" style="--d:2">Amor em forma de salgados.</p>
+                <p class="helper reveal" style="--d:3">Escolha o seu app favorito e aproveite:</p>
+
+                <div class="primary-actions reveal" style="--d:4">
+                    <a href="https://www.ifood.com.br/delivery/duque-de-caxias-rj/nili-salgados-e-doces-nova-campinas/26ee72a1-0d17-4b32-8917-53ac7ea9aeb6"
+                        target="_blank" rel="noopener noreferrer" class="btn btn-ifood">
+                        <span class="btn-row">
+                            <i class="fa-solid fa-motorcycle"></i>
+                            <span class="btn-label">Pedir no iFood</span>
+                        </span>
+                        <span class="rating">
+                            5.0
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </span>
+                    </a>
+
+                    <a href="https://oia.99app.com/dlp9/0pX5Qi" target="_blank" rel="noopener noreferrer"
+                        class="btn btn-99food">
+                        <span class="btn-row">
+                            <i class="fa-solid fa-utensils"></i>
+                            <span class="btn-label">Pedir no 99Food</span>
+                        </span>
+                        <span class="rating">
+                            4.9
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </span>
+                    </a>
+                </div>
+
+                <p class="custom-note reveal" style="--d:5">
+                    <i class="fa-solid fa-cake-candles"></i>
+                    <span><strong>Encomendas personalizadas?</strong> Chama a gente no WhatsApp.</span>
+                </p>
+
+                <div class="secondary-actions reveal" style="--d:6">
+                    <a href="https://wa.me/5521970131747" target="_blank" rel="noopener noreferrer" class="pill">
+                        <span class="pill-icon"><i class="fa-brands fa-whatsapp"></i></span>
+                        <span class="pill-text">
+                            <span class="pill-main">+55 21 97013-1747</span>
+                            <span class="pill-sub">Dúvidas e encomendas</span>
+                        </span>
+                    </a>
+
+                    <a href="https://www.instagram.com/nilisalgadosedoces" target="_blank" rel="noopener noreferrer"
+                        class="pill">
+                        <span class="pill-icon"><i class="fa-brands fa-instagram"></i></span>
+                        <span class="pill-text">
+                            <span class="pill-main">@nilisalgadosedoces</span>
+                            <span class="pill-sub">Novidades e promoções</span>
+                        </span>
+                    </a>
+                </div>
+
             </div>
-
-            <h1 class="headline">Bateu a fome?</h1>
-            <p class="subline">Amor em forma de salgados.</p>
-            <p class="helper">Escolha o seu app favorito e aproveite:</p>
-
-            <div class="primary-actions">
-                <a href="https://www.ifood.com.br/delivery/duque-de-caxias-rj/nili-salgados-e-doces-nova-campinas/26ee72a1-0d17-4b32-8917-53ac7ea9aeb6"
-                    target="_blank" rel="noopener noreferrer" class="btn btn-ifood">
-                    <span class="btn-row">
-                        <i class="fa-solid fa-motorcycle"></i>
-                        <span class="btn-label">Pedir no iFood</span>
-                    </span>
-                    <span class="rating">
-                        5.0
-                        <i class="fa-solid fa-star"></i>
-                        <i class="fa-solid fa-star"></i>
-                        <i class="fa-solid fa-star"></i>
-                        <i class="fa-solid fa-star"></i>
-                        <i class="fa-solid fa-star"></i>
-                    </span>
-                </a>
-
-                <a href="https://oia.99app.com/dlp9/0pX5Qi" target="_blank" rel="noopener noreferrer"
-                    class="btn btn-99food">
-                    <span class="btn-row">
-                        <i class="fa-solid fa-utensils"></i>
-                        <span class="btn-label">Pedir no 99Food</span>
-                    </span>
-                    <span class="rating">
-                        4.9
-                        <i class="fa-solid fa-star"></i>
-                        <i class="fa-solid fa-star"></i>
-                        <i class="fa-solid fa-star"></i>
-                        <i class="fa-solid fa-star"></i>
-                        <i class="fa-solid fa-star-half-stroke"></i>
-                    </span>
-                </a>
-            </div>
-
-            <p class="custom-note">
-                <i class="fa-solid fa-cake-candles"></i>
-                <span><strong>Encomendas personalizadas?</strong> Chama a gente no WhatsApp.</span>
-            </p>
-
-            <div class="secondary-actions">
-                <a href="https://wa.me/5521970131747" target="_blank" rel="noopener noreferrer" class="pill">
-                    <i class="fa-brands fa-whatsapp"></i>
-                    <span class="pill-text">
-                        <span class="pill-main">+55 21 97013-1747</span>
-                        <span class="pill-sub">Dúvidas e encomendas</span>
-                    </span>
-                </a>
-
-                <a href="https://www.instagram.com/nilisalgadosedoces" target="_blank" rel="noopener noreferrer"
-                    class="pill">
-                    <i class="fa-brands fa-instagram"></i>
-                    <span class="pill-text">
-                        <span class="pill-main">@nilisalgadosedoces</span>
-                        <span class="pill-sub">Novidades e promoções</span>
-                    </span>
-                </a>
-            </div>
-
+            <div class="ticket-shadow" aria-hidden="true"></div>
         </div>
     </main>
 
