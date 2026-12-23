@@ -9,7 +9,7 @@
     --gold-600: #b9801f;
     --ink-900: #2b1710;
     --ink-600: #7a5b4c;
-    --scallop: 10px;
+    --scallop: 20px;
 }
 
 * {
@@ -17,17 +17,21 @@
     -webkit-tap-highlight-color: transparent;
 }
 
-html,
-body {
+html {
     height: 100%;
+    -webkit-text-size-adjust: 100%;
+    overscroll-behavior: none;
 }
 
 body {
-    margin: 0;
+    height: 100%;
     min-height: 100vh;
+    min-height: 100svh;
+    margin: 0;
     display: flex;
     flex-direction: column;
     overflow-x: hidden;
+    overscroll-behavior: none;
     font-family: 'Plus Jakarta Sans', sans-serif;
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
@@ -55,7 +59,7 @@ main.page {
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 40px 20px;
+    padding: 40px calc(20px + env(safe-area-inset-right, 0px)) 40px calc(20px + env(safe-area-inset-left, 0px));
 }
 
 .ticket-wrap {
@@ -101,20 +105,20 @@ main.page {
         0 16px 30px -12px rgba(40, 10, 8, .4),
         0 46px 70px -26px rgba(20, 4, 3, .55),
         inset 0 1px 0 rgba(255, 255, 255, .55);
-    mask-image:
-        radial-gradient(circle var(--scallop) at center bottom, #000 calc(var(--scallop) - .5px), transparent var(--scallop)),
-        linear-gradient(#000, #000);
-    mask-size: calc(var(--scallop) * 2) var(--scallop), 100% 100%;
-    mask-position: 0 0, 0 var(--scallop);
-    mask-repeat: repeat-x, no-repeat;
-    mask-composite: add;
-    -webkit-mask-image:
-        radial-gradient(circle var(--scallop) at center bottom, #000 calc(var(--scallop) - .5px), transparent var(--scallop)),
-        linear-gradient(#000, #000);
-    -webkit-mask-size: calc(var(--scallop) * 2) var(--scallop), 100% 100%;
-    -webkit-mask-position: 0 0, 0 var(--scallop);
-    -webkit-mask-repeat: repeat-x, no-repeat;
-    -webkit-mask-composite: source-over;
+    clip-path: polygon(
+        0% 0%, 5% var(--scallop), 10% 0%, 15% var(--scallop), 20% 0%, 25% var(--scallop),
+        30% 0%, 35% var(--scallop), 40% 0%, 45% var(--scallop), 50% 0%, 55% var(--scallop),
+        60% 0%, 65% var(--scallop), 70% 0%, 75% var(--scallop), 80% 0%, 85% var(--scallop),
+        90% 0%, 95% var(--scallop), 100% 0%,
+        100% 100%, 0% 100%
+    );
+    -webkit-clip-path: polygon(
+        0% 0%, 5% var(--scallop), 10% 0%, 15% var(--scallop), 20% 0%, 25% var(--scallop),
+        30% 0%, 35% var(--scallop), 40% 0%, 45% var(--scallop), 50% 0%, 55% var(--scallop),
+        60% 0%, 65% var(--scallop), 70% 0%, 75% var(--scallop), 80% 0%, 85% var(--scallop),
+        90% 0%, 95% var(--scallop), 100% 0%,
+        100% 100%, 0% 100%
+    );
 }
 
 .ticket::after {
@@ -214,7 +218,7 @@ main.page {
 
 @media (min-width: 900px) {
     :root {
-        --scallop: 13px;
+        --scallop: 26px;
     }
 
     .ticket-wrap {
@@ -324,6 +328,9 @@ main.page {
     border-radius: 16px;
     text-decoration: none;
     touch-action: manipulation;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
     transition: transform .35s cubic-bezier(.2, .8, .2, 1), box-shadow .35s ease;
 }
 
@@ -535,13 +542,15 @@ main.page {
 footer {
     position: relative;
     z-index: 1;
+    flex-shrink: 0;
     text-align: center;
-    padding: 18px;
+    padding: 16px calc(18px + env(safe-area-inset-right, 0px)) calc(16px + env(safe-area-inset-bottom, 0px)) calc(18px + env(safe-area-inset-left, 0px));
 }
 
 footer p {
     margin: 0;
     font-size: .72rem;
+    line-height: 1.4;
     color: rgba(255, 255, 255, .72);
 }
 
